@@ -1,4 +1,4 @@
-# TorchXRayVision 
+# XRayVision 
 
 ## What is it?
 
